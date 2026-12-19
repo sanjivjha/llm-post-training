@@ -134,7 +134,7 @@ N["budget_async_gpuh"] = round(STEPS * N["async_step_s"] / 3600 * GPUS)
 N["budget_sync_usd_at_2"] = round(N["budget_sync_gpuh"] * 2.0)
 N["budget_ideal_gen_only_gpuh"] = round(STEPS * (lens.mean() / PER_SEQ_TPS) / 3600 * GPUS)
 
-# Memory for the Colab setup: full fine-tuning vs LoRA r = 16 on every linear layer (real config)
+# Memory for the Chapter 5 laptop run (and a GPU fp16 base): full fine-tuning vs LoRA r = 16 on every linear layer (real config)
 from transformers import AutoConfig  # noqa: E402
 
 cfg = AutoConfig.from_pretrained(SMALL_MODEL, revision=SMALL_MODEL_REV)
@@ -151,6 +151,7 @@ N["lora_r16_params"] = int(lora)
 N["lora_share_of_model"] = r4(lora / P_ALL)
 N["mem_full_ft_GB_16B_per_param"] = round(P_ALL * 16 / 1e9, 1)
 N["mem_lora_GB_fp16_base_plus_16B_adapters"] = round((P_ALL * 2 + lora * 16) / 1e9, 2)
+N["mem_lora_GB_fp32_base_plus_16B_adapters"] = round((P_ALL * 4 + lora * 16) / 1e9, 2)
 
 # A failing run for comparison: the same toy task made too hard (right answer's logit lowered by 4)
 logits_f, rewards_f, lengths_f = make_task(n_prompts=64, k=4, seed=0)

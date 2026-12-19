@@ -193,7 +193,7 @@ N["mem_7b_grpo_beta0_GB"] = round(7e9 * 16 / 1e9)
 N["mem_7b_grpo_kl_GB"] = round(7e9 * (16 + 2) / 1e9)
 
 # --------------------------------------------------------------------------
-# 8. GSM8K and the tokenizer: data for the Colab run and thinking tags
+# 8. GSM8K and the tokenizer: data for the laptop run and thinking tags
 # --------------------------------------------------------------------------
 from datasets import load_dataset  # noqa: E402
 from transformers import AutoTokenizer  # noqa: E402

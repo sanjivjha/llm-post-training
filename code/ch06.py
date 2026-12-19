@@ -178,6 +178,7 @@ def plurality_exact(p_right, n_wrong_values, n):
 ns = np.arange(1, 32, 2)
 spread = [plurality_exact(0.4, 10, int(n)) for n in ns]
 N["plurality_p0.4_10wrong_n1_5_31"] = [r4(spread[0]), r4(spread[2]), r4(spread[-1])]
+N["plurality_p0.4_10wrong_n25"] = r4(spread[list(ns).index(25)])
 fig, ax = new_fig(h=4.2)
 ax.plot(ns, [maj_binary(0.6, n) for n in ns], color=GREEN, marker="o", ms=3, label="60% right, one wrong answer")
 ax.plot(ns, [maj_binary(0.4, n) for n in ns], color=GREY, marker="o", ms=3, label="40% right, one wrong answer")

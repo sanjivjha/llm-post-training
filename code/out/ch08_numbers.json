@@ -1,7 +1,7 @@
 {
  "versions": {
   "python": "3.13.18",
-  "numpy": "2.4.6",
+  "numpy": "2.5.3",
   "matplotlib": "3.11.2",
   "torch": "2.16.0+cpu",
   "transformers": "5.27.1"
@@ -42,15 +42,15 @@
   ],
   "mismatch_bf16_sequence_ratio": 1.4735,
   "mismatch_fp16_mean_abs_max_abs": [
-   0.0035,
-   0.0628
+   0.0038,
+   0.0939
   ],
   "mismatch_fp16_token_ratio_min_max": [
-   0.9584,
-   1.0648
+   0.9686,
+   1.0984
   ],
-  "mismatch_fp16_sequence_ratio": 0.9671,
-  "mismatch_bf16_over_fp16_mean_abs": 4.8,
+  "mismatch_fp16_sequence_ratio": 1.0146,
+  "mismatch_bf16_over_fp16_mean_abs": 4.4,
   "budget_sync_gpuh": 328,
   "budget_async_gpuh": 228,
   "budget_sync_usd_at_2": 656,
@@ -65,6 +65,7 @@
   "lora_share_of_model": 0.0178,
   "mem_full_ft_GB_16B_per_param": 7.9,
   "mem_lora_GB_fp16_base_plus_16B_adapters": 1.13,
+  "mem_lora_GB_fp32_base_plus_16B_adapters": 2.12,
   "fail_hard_initial_accuracy": 0.011,
   "fail_hard_frac_zero_std_first10_last10": [
    0.9062,

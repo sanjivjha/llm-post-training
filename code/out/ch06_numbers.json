@@ -1,7 +1,7 @@
 {
  "versions": {
   "python": "3.13.18",
-  "numpy": "2.4.6",
+  "numpy": "2.5.3",
   "matplotlib": "3.11.2",
   "torch": "2.16.0+cpu",
   "transformers": "5.27.1"
@@ -99,6 +99,7 @@
    0.6391,
    0.9941
   ],
+  "plurality_p0.4_10wrong_n25": 0.9844,
   "vote5_accuracy_from_p0.55": 0.8402,
   "cost_per_solved_short": 0.0145,
   "cost_per_solved_long_thinking": 0.0706,

@@ -7,12 +7,11 @@ Companion code for *Rewarded to Reason* by Sanjiv Kumar Jha (Step by Step series
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python code/get_data.py      # if the book uses downloaded data; data is not shipped
 python code/ch01.py          # one script per chapter
 ```
 
-The notebooks in `notebooks/` mirror the scripts. CPU is enough unless a notebook says otherwise.
+The notebooks in `notebooks/` mirror the scripts. Everything runs on a laptop CPU; no GPU or cloud account is needed.
 
-**GPU notebook:** `notebooks/ch05_grpo_colab.ipynb` runs on a free Colab T4. [Open in Colab](https://colab.research.google.com/github/sanjivjha/rewarded-to-reason/blob/main/notebooks/ch05_grpo_colab.ipynb)
+**Training run:** `notebooks/ch05_grpo_local.ipynb` (script `code/ch05_grpo_local.py`) trains Qwen2.5-0.5B-Instruct with GRPO and LoRA on GSM8K for 40 steps. It saves a checkpoint every 5 steps and resumes if stopped. The book's numbers from this run are in `code/out/ch05_grpo_local_numbers.json` and `code/out/ch05_grpo_local_log.csv`.
 
-Data files are downloaded from their original publishers by `code/get_data.py` and are not redistributed here; see each source's own terms.
+The model (Qwen2.5-0.5B-Instruct, Apache 2.0) and datasets (GSM8K, UltraFeedback binarized, both MIT) download from the Hugging Face Hub at pinned revisions on first run; they are not redistributed here.

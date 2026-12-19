@@ -5,7 +5,7 @@ Sections in a chapter script are separated by a three-line banner:
     # N. Title
     # ------...
 Each section becomes a markdown heading plus one code cell. The first cell sets
-the path so the notebook runs from notebooks/ (or Colab after cloning the repo).
+the path so the notebook runs from notebooks/.
 Usage: python code/make_notebook.py ch01 [--run]
 """
 import re

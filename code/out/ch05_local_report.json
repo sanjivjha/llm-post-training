@@ -1,0 +1,23 @@
+{
+ "acc_strict_before": 0.06,
+ "acc_strict_after": 0.4,
+ "acc_lenient_before": 0.5,
+ "acc_lenient_after": 0.42,
+ "mean_len_before": 218,
+ "mean_len_after": 200,
+ "tokens_per_s_before": 31,
+ "train_minutes": 127,
+ "mean_step_s": 191,
+ "steps1_10": {
+  "reward": 0.138,
+  "frac_zero_std": 0.4,
+  "clipped_ratio": 0.431,
+  "kl": 0.0132
+ },
+ "steps31_40": {
+  "reward": 0.35,
+  "frac_zero_std": 0.05,
+  "clipped_ratio": 0.25,
+  "kl": 0.0262
+ }
+}
