@@ -13,6 +13,6 @@ python code/ch01.py          # one script per chapter
 
 The notebooks in `notebooks/` mirror the scripts. CPU is enough unless a notebook says otherwise.
 
-**GPU notebook:** `notebooks/ch05_grpo_colab.ipynb` runs on a free Colab T4. [Open in Colab](https://colab.research.google.com/github/GITHUB_USER/rewarded-to-reason/blob/main/notebooks/ch05_grpo_colab.ipynb)
+**GPU notebook:** `notebooks/ch05_grpo_colab.ipynb` runs on a free Colab T4. [Open in Colab](https://colab.research.google.com/github/sanjivjha/rewarded-to-reason/blob/main/notebooks/ch05_grpo_colab.ipynb)
 
 Data files are downloaded from their original publishers by `code/get_data.py` and are not redistributed here; see each source's own terms.
