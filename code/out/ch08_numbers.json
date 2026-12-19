@@ -1,0 +1,99 @@
+{
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "matplotlib": "3.11.2",
+  "torch": "2.16.0+cpu",
+  "transformers": "5.27.1"
+ },
+ "numbers": {
+  "r1_total_gpuh": 147000,
+  "r1_usd_per_gpuh": 2.0,
+  "r1zero_gpuh_check": 101376,
+  "r1zero_gpuh_per_step": 9.71,
+  "r1zero_max_tokens_per_step_before_8.2k": 16777216,
+  "minimax_gpuh_3wk": 258048,
+  "minimax_usd_per_gpuh": 2.07,
+  "tokens_per_step": 1024000,
+  "sim_lengths_mean_max": [
+   2018,
+   8192
+  ],
+  "sim_decode_slot_utilization": 0.2464,
+  "assume_per_seq_tps_train_s": [
+   40.0,
+   90.0
+  ],
+  "sync_step_s": 295,
+  "async_step_s": 205,
+  "gen_s": 205,
+  "async_speedup": 1.44,
+  "tis_ratio_0.30_over_0.10": 3.0,
+  "tis_weight_C2": 2.0,
+  "tis_weight_C3_trl_default": 3.0,
+  "mismatch_response_tokens": 60,
+  "mismatch_bf16_mean_abs_max_abs": [
+   0.0167,
+   0.2977
+  ],
+  "mismatch_bf16_token_ratio_min_max": [
+   0.899,
+   1.3468
+  ],
+  "mismatch_bf16_sequence_ratio": 1.4735,
+  "mismatch_fp16_mean_abs_max_abs": [
+   0.0035,
+   0.0628
+  ],
+  "mismatch_fp16_token_ratio_min_max": [
+   0.9584,
+   1.0648
+  ],
+  "mismatch_fp16_sequence_ratio": 0.9671,
+  "mismatch_bf16_over_fp16_mean_abs": 4.8,
+  "budget_sync_gpuh": 328,
+  "budget_async_gpuh": 228,
+  "budget_sync_usd_at_2": 656,
+  "budget_ideal_gen_only_gpuh": 56,
+  "config_layers_hidden_inter_kvdim": [
+   24,
+   896,
+   4864,
+   128
+  ],
+  "lora_r16_params": 8798208,
+  "lora_share_of_model": 0.0178,
+  "mem_full_ft_GB_16B_per_param": 7.9,
+  "mem_lora_GB_fp16_base_plus_16B_adapters": 1.13,
+  "fail_hard_initial_accuracy": 0.011,
+  "fail_hard_frac_zero_std_first10_last10": [
+   0.9062,
+   0.8688
+  ],
+  "fail_hard_accuracy_step200": 0.2605,
+  "dash_reward_first10_last10": [
+   0.2961,
+   0.8625
+  ],
+  "dash_frac_reward_zero_std_first10_last10": [
+   0.2938,
+   0.7625
+  ],
+  "dash_entropy_first10_last10": [
+   0.9298,
+   0.2165
+  ],
+  "dash_kl_first10_last10": [
+   0.0188,
+   1.4437
+  ],
+  "dash_completions/mean_length_first10_last10": [
+   256.9984,
+   231.1703
+  ],
+  "dash_reward_std_first10_last10": [
+   0.3138,
+   0.0888
+  ]
+ }
+}

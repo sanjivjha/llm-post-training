@@ -1,0 +1,83 @@
+{
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "matplotlib": "3.11.2",
+  "torch": "2.16.0+cpu",
+  "transformers": "5.27.1"
+ },
+ "numbers": {
+  "traj_completion_tokens": 1470,
+  "traj_trained_tokens": 270,
+  "traj_trained_share": 0.1837,
+  "traj_tool_share_if_unmasked": 0.8163,
+  "real_prompt_tokens_with_tool_schema": 274,
+  "real_segment_tokens": [
+   [
+    "assistant",
+    25
+   ],
+   [
+    "tool",
+    32
+   ],
+   [
+    "assistant",
+    34
+   ],
+   [
+    "tool",
+    27
+   ],
+   [
+    "assistant",
+    31
+   ]
+  ],
+  "real_completion_trained_share": [
+   149,
+   90,
+   0.604
+  ],
+  "n_plans": 81,
+  "opt_plan": [
+   1,
+   1,
+   -1,
+   -1
+  ],
+  "opt_profit": 120.0,
+  "naive_profit": 50.0,
+  "naive_reward": 0.4167,
+  "worst_reward": -1.5,
+  "share_plans_losing_money": 0.5802,
+  "env_get_prices": [
+   30,
+   25,
+   80,
+   95
+  ],
+  "env_set_schedule_naive": "accepted; profit 50",
+  "env_reward_naive": 0.4167,
+  "train_outcome_reward_step0_25_50_150": [
+   -0.3066,
+   0.6261,
+   0.8972,
+   0.9645
+  ],
+  "train_outcome_seeds_popt_over_0.9": 19,
+  "train_turn_reward_step0_25_50_150": [
+   -0.3066,
+   0.5661,
+   0.8974,
+   0.9843
+  ],
+  "train_turn_seeds_popt_over_0.9": 20,
+  "train_seeds": 20,
+  "train_outcome_first_step_above_naive": 18,
+  "train_outcome_first_step_above_0.9": 52,
+  "train_turn_first_step_above_naive": 19,
+  "train_turn_first_step_above_0.9": 51,
+  "random_policy_reward": -0.3066
+ }
+}

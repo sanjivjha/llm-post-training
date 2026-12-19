@@ -1,0 +1,155 @@
+{
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "matplotlib": "3.11.2",
+  "torch": "2.16.0+cpu",
+  "transformers": "5.27.1"
+ },
+ "numbers": {
+  "qwen3_gpuh_ratio_rl_over_opd": 10.0,
+  "qwen3_aime24_gap_points": 6.8,
+  "passk_n16_c4": {
+   "1": 0.25,
+   "4": 0.728,
+   "8": 0.9615
+  },
+  "passk_n16_c4_k4_by_hand": [
+   495,
+   1820,
+   0.728
+  ],
+  "battery_n_c": [
+   32,
+   4
+  ],
+  "battery_passk": {
+   "1": 0.125,
+   "4": 0.4306,
+   "8": 0.7045,
+   "16": 0.9494
+  },
+  "naive_1-(1-p)^8_battery": 0.6564,
+  "toy_pass@1_base_rl": [
+   0.204,
+   0.45
+  ],
+  "toy_pass@8_base_rl": [
+   0.5321,
+   0.5966
+  ],
+  "toy_pass@64_base_rl": [
+   0.7449,
+   0.6
+  ],
+  "toy_pass@256_base_rl": [
+   0.7989,
+   0.6
+  ],
+  "toy_crossover_k": 14,
+  "entropy_before_after": [
+   1.0297,
+   0.6129
+  ],
+  "entropy_uniform3": 1.0986,
+  "toy_entropy_coef0.0_start_end": [
+   1.4324,
+   0.0623
+  ],
+  "toy_entropy_coef0.0_share_of_drop_first_1/12": 0.6008,
+  "toy_entropy_coef0.0_accuracy_start_end": [
+   0.3291,
+   0.997
+  ],
+  "toy_entropy_coef0.0_share_of_gain_first_1/12": 0.813,
+  "toy_entropy_coef0.3_start_end": [
+   1.4324,
+   0.6653
+  ],
+  "toy_entropy_coef0.3_share_of_drop_first_1/12": 0.6763,
+  "toy_entropy_coef0.3_accuracy_start_end": [
+   0.3291,
+   0.9874
+  ],
+  "toy_entropy_coef0.3_share_of_gain_first_1/12": 0.7671,
+  "toy_share_prompts_one_method_over_90pct": 0.9844,
+  "toy_share_prompts_one_method_over_90pct_coef0.3": 0.1562,
+  "overlong_penalty_16384_18432_20480_21000": [
+   0.0,
+   -0.5,
+   -1.0,
+   -1.0
+  ],
+  "grpo_per_token_penalty_100_vs_1000_tokens": [
+   0.01,
+   0.001
+  ],
+  "majority5_p0.6": 0.6826,
+  "majority5_p0.4": 0.3174,
+  "majority31_p0.6_p0.4": [
+   0.8716,
+   0.1284
+  ],
+  "majority25_p0.6_p0.4": [
+   0.8462,
+   0.1538
+  ],
+  "plurality_p0.4_10wrong_n1_5_31": [
+   0.4,
+   0.6391,
+   0.9941
+  ],
+  "vote5_accuracy_from_p0.55": 0.8402,
+  "cost_per_solved_short": 0.0145,
+  "cost_per_solved_long_thinking": 0.0706,
+  "cost_per_solved_vote5_short": 0.0476,
+  "opd_token_adv_teacher0.2_student0.5": -0.9163,
+  "teacher_hint": "Hint: hours = energy (MWh) divided by power (MW), and 6 / 1.5 = 4.",
+  "opd_student_reply": "Answer: 6 hours.",
+  "opd_tokens": [
+   "Answer",
+   ":",
+   " ",
+   "6",
+   " hours",
+   ".",
+   "<|im_end|>"
+  ],
+  "opd_logp_student": [
+   -0.42,
+   -0.001,
+   -0.52,
+   -0.438,
+   -0.109,
+   -0.341,
+   -0.234
+  ],
+  "opd_logp_teacher": [
+   -0.007,
+   -0.001,
+   -0.058,
+   -3.386,
+   -2.133,
+   -0.479,
+   -0.033
+  ],
+  "opd_token_advantage": [
+   0.413,
+   0.0,
+   0.462,
+   -2.949,
+   -2.023,
+   -0.138,
+   0.201
+  ],
+  "opd_reverse_kl_estimate_sum": 4.034,
+  "p_digit4_teacher_student": [
+   0.9595,
+   0.1622
+  ],
+  "p_digit6_teacher_student": [
+   0.0338,
+   0.6456
+  ]
+ }
+}

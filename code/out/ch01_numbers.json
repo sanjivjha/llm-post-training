@@ -1,0 +1,237 @@
+{
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "matplotlib": "3.11.2",
+  "torch": "2.16.0+cpu",
+  "transformers": "5.27.1"
+ },
+ "numbers": {
+  "model_params": 494032768,
+  "model_layers": 24,
+  "model_hidden": 896,
+  "vocab_tokens": 151665,
+  "vocab_rows": 151936,
+  "log10_responses_20_tokens": 103.6,
+  "question": "A grid battery stores 6 MWh and discharges at a steady 1.5 MW. How many hours does a full discharge take? Reply in one sentence that ends with 'Answer: <number>'.",
+  "prompt_tokens": 71,
+  "greedy_answer": "Answer: 6 hours.",
+  "greedy_reward": 0.0,
+  "rollouts": 32,
+  "rollout_max_new_tokens": 40,
+  "rollouts_correct": 4,
+  "rollouts_numeric_answer": 16,
+  "rollouts_answer_6": 8,
+  "rollouts_no_numeric_answer": 16,
+  "rollout_examples": [
+   "Answer: 6 hours.",
+   "Answer: 6 hours. It takes 6 hours for a full discharge of a 6-MH grid battery eq",
+   "Answer: 4 hours.",
+   "To calculate the number of hours it takes to discharge 6 MWh of a fully charged ",
+   "The full discharge of a grid battery at 1.5 MW/6 MWh and a steady rate takes app",
+   "Answer: A full discharge takes 4 hours based on a 6 MWh grid battery that discha"
+  ],
+  "rollout_categories": {
+   "4": 4,
+   "6": 8,
+   "other": 4,
+   "none": 16
+  },
+  "rollouts_say_4_hours_reward0": [
+   "Answer: A full discharge takes 4 hours based on a 6 MWh grid",
+   "To find out how long the full discharge time of the grid bat",
+   "Answer: It takes 4 hours for a full discharge of a grid batt",
+   "As a grid battery with 6 MWh capacity and a discharge rate o",
+   "To answer the question: A full discharge of a grid battery w",
+   "Answer: The full discharge time for a grid battery storing 6",
+   "Answer: A full charge cycle of 6 MWh and a charging rate of "
+  ],
+  "state_text": "A full discharge takes ",
+  "state_prefix_tokens": [
+   "A",
+   " full",
+   " discharge",
+   " takes",
+   " "
+  ],
+  "state_top10_tokens": [
+   "4",
+   "6",
+   "1",
+   "3",
+   "2",
+   "8",
+   "7",
+   "5",
+   "0",
+   "9"
+  ],
+  "state_top10_probs": [
+   0.797,
+   0.097,
+   0.029,
+   0.026,
+   0.024,
+   0.011,
+   0.006,
+   0.005,
+   0.004,
+   0.001
+  ],
+  "p_token_4": 0.797,
+  "p_not_4": 0.203,
+  "state_entropy_nats": 0.829,
+  "six_tokens": [
+   "Answer",
+   ":",
+   " ",
+   "6",
+   " hours",
+   ".",
+   "<|im_end|>"
+  ],
+  "six_token_logprobs": [
+   -0.42,
+   -0.001,
+   -0.52,
+   -0.438,
+   -0.109,
+   -0.341,
+   -0.234
+  ],
+  "six_token_probs": [
+   0.657,
+   0.999,
+   0.594,
+   0.646,
+   0.896,
+   0.711,
+   0.792
+  ],
+  "six_logprob": -2.063,
+  "six_prob": 0.1271,
+  "four_tokens": [
+   "Answer",
+   ":",
+   " ",
+   "4",
+   " hours",
+   ".",
+   "<|im_end|>"
+  ],
+  "four_token_logprobs": [
+   -0.42,
+   -0.001,
+   -0.52,
+   -1.819,
+   -0.283,
+   -0.35,
+   -0.413
+  ],
+  "four_token_probs": [
+   0.657,
+   0.999,
+   0.594,
+   0.162,
+   0.753,
+   0.704,
+   0.662
+  ],
+  "four_logprob": -3.807,
+  "four_prob": 0.0222,
+  "ratio_six_over_four": 5.7,
+  "real_pg_loss": 0.4359,
+  "real_grad_norm": 626.5,
+  "lr1e-05_four_logprob": -1.506,
+  "lr1e-05_six_logprob": -4.769,
+  "lr1e-05_four_prob": 0.222,
+  "lr1e-05_six_prob": 0.00849,
+  "lr1e-05_ratio_four_over_six": 26.1,
+  "lr1e-05_four_gain": 10.0,
+  "lr1e-05_greedy_answer": "Answer: 4 hours.",
+  "lr1e-04_four_logprob": -12.385,
+  "lr1e-04_six_logprob": -17.246,
+  "lr1e-04_four_prob": 4.18e-06,
+  "lr1e-04_six_prob": 3.24e-08,
+  "lr1e-04_ratio_four_over_six": 129.1,
+  "lr1e-04_four_gain": 0.0,
+  "pg_p0": [
+   0.3333,
+   0.3333,
+   0.3333
+  ],
+  "pg_rewards": [
+   1.0,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "pg_baseline": 0.5,
+  "pg_advantages": [
+   0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  "pg_grad": [
+   0.25,
+   -0.125,
+   -0.125
+  ],
+  "pg_eta": 2.0,
+  "pg_z1": [
+   0.5,
+   -0.25,
+   -0.25
+  ],
+  "pg_exp_z1": [
+   1.6487,
+   0.7788,
+   0.7788
+  ],
+  "pg_p1": [
+   0.5142,
+   0.2429,
+   0.2429
+  ],
+  "pg_expected_reward_before": 0.3333,
+  "pg_expected_reward_after": 0.5142,
+  "pg_grad_no_baseline": [
+   0.3333,
+   -0.1667,
+   -0.1667
+  ],
+  "pg_allright_grad_baseline": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pg_allright_grad_no_baseline": [
+   0.6667,
+   -0.3333,
+   -0.3333
+  ],
+  "pg_group_adv_population_std": [
+   1.0,
+   -1.0,
+   1.0,
+   -1.0
+  ],
+  "var_policy": [
+   0.7,
+   0.2,
+   0.1
+  ],
+  "var_G": 4,
+  "var_trials": 20000,
+  "var_true_grad_z0": 0.21,
+  "var_mean_no_baseline": 0.211,
+  "var_mean_batch_mean_baseline": 0.1564,
+  "var_expected_batch_mean_baseline": 0.1575,
+  "var_std_no_baseline": 0.3,
+  "var_std_batch_mean_baseline": 0.0945,
+  "var_std_ratio": 3.17,
+  "var_mean_loo_baseline": 0.2078,
+  "var_std_loo_baseline": 0.1264
+ }
+}

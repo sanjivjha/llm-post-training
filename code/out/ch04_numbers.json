@@ -1,0 +1,175 @@
+{
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "matplotlib": "3.11.2",
+  "torch": "2.16.0+cpu",
+  "transformers": "5.27.1"
+ },
+ "numbers": {
+  "cf_Z": 4.5382,
+  "cf_pstar": [
+   0.8141,
+   0.0661,
+   0.1198
+  ],
+  "cf_objective_at_pstar": 0.7563,
+  "cf_objective_at_ref": 0.6,
+  "cf_best_of_20000_random_policies": 0.7563,
+  "cf_log_Z_times_beta": 0.7563,
+  "cf_recovered_reward": [
+   1.0,
+   0.0,
+   0.5
+  ],
+  "cf_reward_gap_0_minus_2_from_ratios": 0.5,
+  "dpo_implicit_rewards": [
+   0.05,
+   -0.1
+  ],
+  "dpo_margin": 0.15,
+  "dpo_loss": 0.621,
+  "dpo_grad_weight": 0.4626,
+  "dpo_effective_advantage": 0.0463,
+  "dpo_loss_at_init": 0.6931,
+  "dpo_loss_margin_1_2_5": [
+   0.3133,
+   0.1269,
+   0.0067
+  ],
+  "ipo_h": 1.5,
+  "ipo_target": 5.0,
+  "ipo_loss": 12.25,
+  "simpo_lengths": [
+   20,
+   25
+  ],
+  "simpo_avg_logp": [
+   -0.6,
+   -0.6
+  ],
+  "simpo_loss": 1.3133,
+  "simpo_loss_if_no_gamma": 0.6931,
+  "kto_desirable_loss": 0.4875,
+  "kto_undesirable_loss": 0.475,
+  "online_generations_judge_calls_both_orders": [
+   2000,
+   2000
+  ],
+  "orpo_avg_probs": [
+   0.5488,
+   0.5488
+  ],
+  "orpo_odds_term": 0.6931,
+  "orpo_sft_term": 0.6,
+  "real_pairs_train_heldout": [
+   4,
+   4
+  ],
+  "real_train_prompts": [
+   "Complete the sentence by providing an appropriate word.\nShe was wearin",
+   "Arrange the numbers 5, 13, 99, 1, and 22 in descending order. What is ",
+   "\u2018I need your help to write an article. The topic is about a contract c",
+   "In this task, you are given a country name and you need to return the "
+  ],
+  "real_response_tokens_train": [
+   [
+    29,
+    14
+   ],
+   [
+    40,
+    41
+   ],
+   [
+    28,
+    21
+   ],
+   [
+    6,
+    37
+   ]
+  ],
+  "real_ref_logp_train": [
+   [
+    -47.66,
+    -38.66
+   ],
+   [
+    -26.53,
+    -19.38
+   ],
+   [
+    -14.81,
+    -42.04
+   ],
+   [
+    -20.91,
+    -58.65
+   ]
+  ],
+  "real_trained_params": 178949504,
+  "real_init_losses": [
+   0.6931,
+   0.6931,
+   0.6931,
+   0.6931,
+   0.6931,
+   0.6931,
+   0.6931,
+   0.6931
+  ],
+  "real_init_loss_max_abs_dev_from_ln2": 1.9e-09,
+  "real_lr_steps": [
+   2e-05,
+   5
+  ],
+  "real_train_loss_by_step": [
+   0.6931,
+   0.6474,
+   0.6058,
+   0.5678,
+   0.5329,
+   0.5006
+  ],
+  "real_chosen_change_by_step": [
+   0.0,
+   0.484,
+   0.942,
+   1.378,
+   1.795,
+   2.195
+  ],
+  "real_rejected_change_by_step": [
+   0.0,
+   -0.455,
+   -0.897,
+   -1.327,
+   -1.75,
+   -2.171
+  ],
+  "real_after_step1_loss": 0.6474,
+  "real_per_pair_chosen_rejected_change_final": [
+   [
+    3.22,
+    -1.42
+   ],
+   [
+    1.7,
+    -0.54
+   ],
+   [
+    1.11,
+    -3.62
+   ],
+   [
+    2.75,
+    -3.1
+   ]
+  ],
+  "real_heldout_loss_after": 0.6898,
+  "real_heldout_margin_positive_after": 3,
+  "runtime_seconds": 211,
+  "peak_memory_MB": 4380
+ }
+}

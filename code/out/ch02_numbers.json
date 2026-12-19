@@ -1,0 +1,139 @@
+{
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "matplotlib": "3.11.2",
+  "torch": "2.16.0+cpu",
+  "transformers": "5.27.1"
+ },
+ "numbers": {
+  "hook_strict_correct": 4,
+  "hook_say_4_hours_reward0": 7,
+  "hook_example_reward0": "Answer: A full discharge takes 4 hours based on a 6 MWh grid",
+  "checker_strict": 4,
+  "checker_last_number": 8,
+  "checker_any_number": 10,
+  "checker_last_number_only": 4,
+  "checker_strict_only": 0,
+  "checker_last_number_examples": [
+   "ty by the discharge rate: 6 MWh / 1.5 MW = 4 hours",
+   "ed on the amount of energy required to discharge (",
+   "discharging at a steady rate of 1.5 MW is 4 hours."
+  ],
+  "gsm8k_train": 7473,
+  "gsm8k_final_with_comma": 79,
+  "gsm8k_final_plain_integer": 7394,
+  "gsm8k_reward_demo": [
+   1.0,
+   0.0
+  ],
+  "bt_p": 0.69,
+  "bt_loss": 0.3711,
+  "bt_grad_rA": -0.31,
+  "bt_grad_rB": 0.31,
+  "bt_fit_scores_l2_0.01": [
+   2.3234,
+   -0.2395,
+   0.0
+  ],
+  "bt_fit_pA_beats_B": 0.9284,
+  "bt_fit_pB_beats_C": 0.4404,
+  "bt_fit_rA_no_l2_after_5000_20000": [
+   5.6469,
+   7.0718
+  ],
+  "instructgpt_pairs_K4_K9": [
+   6,
+   36
+  ],
+  "uf_pairs": 2000,
+  "uf_score_ties": 272,
+  "uf_median_tokens_chosen_rejected": [
+   229,
+   182
+  ],
+  "uf_length_ties": 28,
+  "uf_share_chosen_longer": 0.558,
+  "uf_share_chosen_longer_excl_ties": 0.5659,
+  "uf_share_chosen_longer_gap_ge2": 0.5823,
+  "uf_share_chosen_longer_gap_lt2": 0.5519,
+  "uf_bt_length_w_per_100_tokens": 0.2096,
+  "uf_bt_length_p_plus100": 0.5522,
+  "uf_bt_length_test_accuracy": 0.566,
+  "uf_bt_length_test_pairs": 1000,
+  "uf_fig_bins_share": [
+   0.2545,
+   0.3951,
+   0.4451,
+   0.5196,
+   0.5344,
+   0.6186,
+   0.6972
+  ],
+  "uf_fig_bins_count": [
+   110,
+   243,
+   328,
+   662,
+   305,
+   215,
+   109
+  ],
+  "rubric_score": 0.6667,
+  "rubric_num_den": [
+   6,
+   9
+  ],
+  "judge_pairs_available_short": 10,
+  "judge_pairs": 10,
+  "judge_mean_pA_chosen_first_second": [
+   0.8985,
+   0.8697
+  ],
+  "judge_says_A_share": 0.95,
+  "judge_agree_label_chosen_first": 9,
+  "judge_agree_label_chosen_second": 0,
+  "judge_consistent_pairs": 1,
+  "judge_flips_with_order": 9,
+  "judge_agree_label_order_averaged": 8,
+  "prm_outcome_reward": 1.0,
+  "prm_min_aggregate": 0.0,
+  "prm_step_probs_example": [
+   0.95,
+   0.3,
+   0.9
+  ],
+  "prm_product_aggregate": 0.2565,
+  "prm_min_prob_aggregate": 0.3,
+  "hack_step0_proxy_true": [
+   0.4667,
+   0.1667
+  ],
+  "hack_step0_probs": [
+   0.3333,
+   0.3333,
+   0.3333
+  ],
+  "hack_step20_proxy_true": [
+   0.8491,
+   0.0318
+  ],
+  "hack_step20_probs": [
+   0.0636,
+   0.9081,
+   0.0283
+  ],
+  "hack_step60_proxy_true": [
+   0.8867,
+   0.0084
+  ],
+  "hack_step60_probs": [
+   0.0167,
+   0.976,
+   0.0073
+  ],
+  "hack_strict_step60_true": 0.4864,
+  "runtime_seconds": 68,
+  "peak_memory_MB": 3348
+ }
+}

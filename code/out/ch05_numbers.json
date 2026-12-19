@@ -1,0 +1,211 @@
+{
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "matplotlib": "3.11.2",
+  "torch": "2.16.0+cpu",
+  "transformers": "5.27.1"
+ },
+ "numbers": {
+  "r1zero_gpu_hours_check": 101376,
+  "r1zero_gpuh_per_step": 9.71,
+  "r1zero_responses_per_step": 512,
+  "r1zero_aime_gain_points": 62.3,
+  "adv_1001_population": [
+   1.0,
+   -1.0,
+   -1.0,
+   1.0
+  ],
+  "adv_1001_sample": [
+   0.866,
+   -0.866,
+   -0.866,
+   0.866
+  ],
+  "adv_1001_trl": [
+   0.8659,
+   -0.8659,
+   -0.8659,
+   0.8659
+  ],
+  "adv_g8_3right_population": [
+   1.291,
+   -0.7746
+  ],
+  "adv_g8_3right_sample": [
+   1.2076,
+   -0.7246
+  ],
+  "adv_g8_3right_none": [
+   0.625,
+   -0.375
+  ],
+  "trl_nanstd_1001": 0.5774,
+  "trl_adv_1001": [
+   0.8659,
+   -0.8659,
+   -0.8659,
+   0.8659
+  ],
+  "hand_rewards": [
+   0.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "hand_mean_sample_std": [
+   0.25,
+   0.5
+  ],
+  "hand_adv_sample": [
+   -0.5,
+   1.5,
+   -0.5,
+   -0.5
+  ],
+  "hand_adv_population": [
+   -0.5774,
+   1.7321,
+   -0.5774,
+   -0.5774
+  ],
+  "hand_grad": [
+   0.375,
+   -0.25,
+   -0.125
+  ],
+  "hand_exp_grad": [
+   1.455,
+   0.7788,
+   0.8825
+  ],
+  "hand_p_times_exp_and_sum": [
+   0.291,
+   0.3894,
+   0.2647,
+   0.9451
+  ],
+  "hand_p1": [
+   0.3079,
+   0.412,
+   0.2801
+  ],
+  "hand_expected_reward_before_after": [
+   0.2,
+   0.3079
+  ],
+  "hand_ratios": [
+   1.5394,
+   0.824,
+   0.9337
+  ],
+  "hand_clip_check": {
+   "4 hours (A>0)": "ratio 1.539 > 1.2: clipped on a second pass",
+   "9 hours (A<0)": "ratio 0.824 >= 0.8: still active",
+   "0.25 hours (A<0)": "ratio 0.934 >= 0.8: still active"
+  },
+  "adv_G2_sample": [
+   -0.7071,
+   0.7071
+  ],
+  "hand_surrogate_start": -0.0,
+  "zero_var_prob": {
+   "p=0.5,G=8": 0.0078,
+   "p=0.9,G=8": 0.4305,
+   "p=0.95,G=8": 0.6634,
+   "p=0.9,G=16": 0.1853,
+   "p=0.125,G=8": 0.3436
+  },
+  "groups_to_fill_32_at_p0.9_G8": 56.2,
+  "tokweight_grpo": [
+   0.05,
+   -0.005
+  ],
+  "tokweight_dapo": [
+   0.0091,
+   -0.0091
+  ],
+  "tokweight_drgrpo": [
+   0.000977,
+   -0.000977
+  ],
+  "seqshare_grpo": [
+   0.5,
+   0.5
+  ],
+  "seqshare_dapo": [
+   0.0909,
+   0.9091
+  ],
+  "seqshare_drgrpo": [
+   0.0909,
+   0.9091
+  ],
+  "grpo_short_over_long_per_token": 10.0,
+  "clip_ratio1.25_eps0.2": 1.2,
+  "clip_ratio1.25_epshigh0.28": 1.25,
+  "max_new_prob_from_0.01_eps0.2_0.28": [
+   0.012,
+   0.0128
+  ],
+  "max_new_prob_from_0.9_eps0.2": 1.0,
+  "gspo_token_ratios": [
+   1.1052,
+   0.9802,
+   1.0513,
+   1.0305
+  ],
+  "gspo_seq_ratio": 1.0408,
+  "gspo_in_range_3e-4_4e-4": false,
+  "cispo_weights": {
+   "0.6": 0.6,
+   "1.6": 1.6,
+   "7.0": 5.0
+  },
+  "k3_token": 0.0187,
+  "beta_k3": 1.87e-05,
+  "mem_7b_grpo_beta0_GB": 112,
+  "mem_7b_grpo_kl_GB": 126,
+  "gsm8k_train_test": [
+   7473,
+   1319
+  ],
+  "gsm8k_ref_solution_tokens_mean_median_max": [
+   121.8,
+   111,
+   453
+  ],
+  "gsm8k_ref_solution_share_le_256": 0.9773,
+  "think_tag_tokens_qwen2.5": [
+   "<th",
+   "ink",
+   ">"
+  ],
+  "gsm8k_example_answer_line": "#### 72",
+  "toy_prompts_candidates_G": [
+   64,
+   4,
+   8
+  ],
+  "toy_initial_accuracy": 0.2555,
+  "toy_sample_accuracy_step0_50_150": [
+   0.2555,
+   0.4795,
+   0.6931
+  ],
+  "toy_sample_frac_zero_std_first10_last10": [
+   0.325,
+   0.6
+  ],
+  "toy_none_accuracy_step0_50_150": [
+   0.2555,
+   0.4612,
+   0.6616
+  ],
+  "toy_none_frac_zero_std_first10_last10": [
+   0.325,
+   0.575
+  ]
+ }
+}
