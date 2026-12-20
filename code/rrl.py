@@ -1,4 +1,4 @@
-"""Shared helpers for *Rewarded to Reason* (all chapters).
+"""Shared helpers for *LLM Post-Training: Rewarded to Reason* (all chapters).
 
 Plain numpy for every mechanic, so each number can be checked by hand; torch and
 transformers only where a real model makes the point. CPU only.

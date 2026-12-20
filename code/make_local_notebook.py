@@ -13,7 +13,7 @@ parts = re.split(r"^# -{10,} (.+)\n", body, flags=re.M)
 
 intro = """# A small GRPO run on a laptop CPU
 
-Companion notebook for Chapter 5 of *Rewarded to Reason*, section 5.8. It trains Qwen2.5-0.5B-Instruct with GRPO and LoRA on GSM8K questions of at most two calculations: 40 steps, each with 2 questions and 8 answers per question, and a correctness reward. It plots reward, the share of zero-variance groups, KL and answer length, and measures greedy accuracy on 50 test questions before and after, scored strictly (answer on a `#### <number>` line) and leniently (last number anywhere).
+Companion notebook for Chapter 5 of *LLM Post-Training: Rewarded to Reason*, section 5.8. It trains Qwen2.5-0.5B-Instruct with GRPO and LoRA on GSM8K questions of at most two calculations: 40 steps, each with 2 questions and 8 answers per question, and a correctness reward. It plots reward, the share of zero-variance groups, KL and answer length, and measures greedy accuracy on 50 test questions before and after, scored strictly (answer on a `#### <number>` line) and leniently (last number anywhere).
 
 No GPU and no cloud account are needed. On 2 CPU cores the whole notebook took about two hours (127 minutes of training); a laptop with more cores is faster. It saves a checkpoint every 5 steps and resumes if stopped. Install once:
 

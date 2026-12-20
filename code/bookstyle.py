@@ -1,13 +1,13 @@
-"""House figure style for 'Look Before You Model' (matches Will It Generalize? figures).
+"""House figure style for the Step by Step books, used here for 'LLM Post-Training: Rewarded to Reason'.
 
 Usage in a cell:
-    import sys; sys.path.insert(0, '/home/claude/eda/tools')
+    import sys; sys.path.insert(0, 'code')   # run from the repo root
     from bookstyle import apply, new_fig, finish, BLUE, GREY, ORANGE, GREEN, LIGHT
     apply()
     fig, ax = new_fig()
     ... plot ...
     finish(fig, ax, title='Takeaway sentence as the title', subtitle='Dataset, what is shown',
-           path='/home/claude/eda/images/ch03_fig_01.png')
+           path='images/ch03_fig_01.png')
 """
 import matplotlib
 matplotlib.use("Agg")

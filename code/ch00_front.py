@@ -1,4 +1,4 @@
-"""Front and back matter figures for 'Rewarded to Reason'.
+"""Front and back matter figures for 'LLM Post-Training: Rewarded to Reason'.
 
 Draws the chapter map in Start here (images/start_fig_01.png) and the back-cover
 figure (images/backcover.png, the pass@k crossover of Chapter 6). No data needed.
